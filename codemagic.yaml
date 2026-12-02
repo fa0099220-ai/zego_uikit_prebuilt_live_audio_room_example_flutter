@@ -6,9 +6,12 @@ workflows:
       java: 17
     working_directory: live_audio_room
     scripts:
+      - name: Set Java 17 for Flutter
+        script: flutter config --jdk-dir="$JAVA_HOME"
       - name: Get Flutter packages
         script: flutter pub get
       - name: Build APK
         script: flutter build apk --release
     artifacts:
       - live_audio_room/build/**/outputs/**/*.apk
+
