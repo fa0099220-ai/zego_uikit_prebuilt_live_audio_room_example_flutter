@@ -30,8 +30,9 @@ class LivePageState extends State<LivePage> {
   Widget build(BuildContext context) {
     return SafeArea(
       child: ZegoUIKitPrebuiltLiveAudioRoom(
-        appID: yourAppID /*input your AppID*/,
-        appSign: yourAppSign /*input your AppSign*/,
+               appID: 720468814,
+                appSign: '53775208b75777ac9a97c3b0132b05dc531387bdcca091f319e27ba2acd74e23',
+
         userID: localUserID,
         userName: 'user_$localUserID',
         roomID: widget.roomID,
