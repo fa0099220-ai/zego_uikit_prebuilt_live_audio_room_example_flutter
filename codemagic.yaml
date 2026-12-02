@@ -1,6 +1,9 @@
 workflows:
   android-workflow:
     name: Voxa Android APK
+    environment:
+      flutter: stable
+      java: 17
     working_directory: live_audio_room
     scripts:
       - name: Get Flutter packages
